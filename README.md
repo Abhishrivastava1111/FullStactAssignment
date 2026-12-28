@@ -4,7 +4,7 @@ A full-stack clinic management app with role-based dashboards for admins, doctor
 
 ## Features
 
-- Sign up and log in, with roles (admin, doctor, compounder, patient)
+- Sign up and log in, with roles for admins, doctors and compounders
 - Admin dashboard to add and manage users
 - Doctor dashboard to add patients and view their records
 - JPA entity relationships (one-to-one, one-to-many, many-to-many) between users, roles, doctors and patients
